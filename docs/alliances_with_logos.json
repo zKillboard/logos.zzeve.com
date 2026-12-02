@@ -1,116 +1,110 @@
 {
   "newest": [
     {
-      "id": 99012033,
-      "ticker": "ELPIS",
-      "logoSince": "2026-10-20",
-      "startDate": "2023-01-25T03:54:03Z"
+      "id": 99013229,
+      "ticker": "LIGMA",
+      "logoSince": "2026-12-02",
+      "startDate": "2024-05-10T21:13:01Z"
     },
     {
-      "id": 99012697,
-      "ticker": "H-ELM",
-      "logoSince": "2026-10-20",
-      "startDate": "2023-10-23T03:14:10Z"
+      "id": 99013400,
+      "ticker": "OA.",
+      "logoSince": "2026-12-02",
+      "startDate": "2024-07-14T12:02:47Z"
     },
     {
-      "id": 99013156,
-      "ticker": "8GDWS",
-      "logoSince": "2026-10-20",
-      "startDate": "2024-04-13T05:00:33Z"
+      "id": 99013437,
+      "ticker": "SCA",
+      "logoSince": "2026-12-02",
+      "startDate": "2024-08-10T03:22:44Z"
     },
     {
-      "id": 99013564,
-      "ticker": "DODIK",
-      "logoSince": "2026-10-20",
-      "startDate": "2024-10-06T07:22:23Z"
+      "id": 99013580,
+      "ticker": "HIGH.",
+      "logoSince": "2026-12-02",
+      "startDate": "2024-10-15T00:06:55Z"
     },
     {
-      "id": 99013983,
-      "ticker": "ROYAL",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-03-23T01:22:03Z"
+      "id": 99014062,
+      "ticker": "-D.D-",
+      "logoSince": "2026-12-02",
+      "startDate": "2025-04-27T20:31:50Z"
     },
     {
-      "id": 99014035,
-      "ticker": "FISHY",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-04-17T14:24:03Z"
+      "id": 99014296,
+      "ticker": "RELY.",
+      "logoSince": "2026-12-02",
+      "startDate": "2025-08-03T10:51:15Z"
     },
     {
-      "id": 99014348,
-      "ticker": "K-162",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-08-27T19:01:41Z"
+      "id": 99014614,
+      "ticker": "INZON",
+      "logoSince": "2026-12-02",
+      "startDate": "2025-12-04T23:13:00Z"
     },
     {
-      "id": 99014522,
-      "ticker": "FIRE",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-11-10T00:57:29Z"
+      "id": 99014712,
+      "ticker": "CNG",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-01-12T13:07:27Z"
     },
     {
-      "id": 99014575,
-      "ticker": "HUSS",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-11-25T22:28:33Z"
+      "id": 99014747,
+      "ticker": "APE-X",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-01-25T12:34:50Z"
     },
     {
-      "id": 99014640,
-      "ticker": "KDR",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-12-15T14:09:34Z"
+      "id": 99014748,
+      "ticker": "SL0NS",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-01-25T21:04:00Z"
     },
     {
-      "id": 99014668,
-      "ticker": "RAVEN",
-      "logoSince": "2026-10-20",
-      "startDate": "2025-12-27T21:09:47Z"
+      "id": 99014869,
+      "ticker": "PLAGA",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-03-14T19:44:27Z"
     },
     {
-      "id": 99014719,
-      "ticker": "MN",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-01-16T17:57:33Z"
+      "id": 99014874,
+      "ticker": "TYTC",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-03-18T10:03:26Z"
     },
     {
-      "id": 99014720,
-      "ticker": "MSS",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-01-17T17:52:24Z"
+      "id": 99014933,
+      "ticker": "EXPR",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-04-15T20:11:12Z"
     },
     {
-      "id": 99014736,
-      "ticker": "RIDER",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-01-21T18:26:26Z"
+      "id": 99015003,
+      "ticker": "-HXN-",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-05-16T17:56:07Z"
     },
     {
-      "id": 99014767,
-      "ticker": "JUDGE",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-01-31T16:22:54Z"
-    },
-    {
-      "id": 99014768,
-      "ticker": "SPA",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-02-01T01:15:16Z"
-    },
-    {
-      "id": 99014816,
-      "ticker": "DSARG",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-02-19T12:48:34Z"
-    },
-    {
-      "id": 99014821,
-      "ticker": "NASTY",
-      "logoSince": "2026-10-20",
-      "startDate": "2026-02-20T20:13:04Z"
+      "id": 99015016,
+      "ticker": "SLIDE",
+      "logoSince": "2026-12-02",
+      "startDate": "2026-05-20T23:17:48Z"
     }
   ],
   "hasLogos": {
     "2026-05": [
+      {
+        "id": 99015003,
+        "ticker": "-HXN-",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-05-16T17:56:07Z"
+      },
+      {
+        "id": 99015016,
+        "ticker": "SLIDE",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-05-20T23:17:48Z"
+      },
       {
         "id": 99015001,
         "ticker": "FUEL",
@@ -119,6 +113,12 @@
       }
     ],
     "2026-04": [
+      {
+        "id": 99014933,
+        "ticker": "EXPR",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-04-15T20:11:12Z"
+      },
       {
         "id": 99014953,
         "ticker": "BTB",
@@ -133,6 +133,18 @@
       }
     ],
     "2026-03": [
+      {
+        "id": 99014869,
+        "ticker": "PLAGA",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-03-14T19:44:27Z"
+      },
+      {
+        "id": 99014874,
+        "ticker": "TYTC",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-03-18T10:03:26Z"
+      },
       {
         "id": 99014871,
         "ticker": "JUI-C",
@@ -173,6 +185,24 @@
       }
     ],
     "2026-01": [
+      {
+        "id": 99014747,
+        "ticker": "APE-X",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-01-25T12:34:50Z"
+      },
+      {
+        "id": 99014712,
+        "ticker": "CNG",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-01-12T13:07:27Z"
+      },
+      {
+        "id": 99014748,
+        "ticker": "SL0NS",
+        "logoSince": "2026-12-02",
+        "startDate": "2026-01-25T21:04:00Z"
+      },
       {
         "id": 99014767,
         "ticker": "JUDGE",
@@ -241,6 +271,12 @@
       }
     ],
     "2025-12": [
+      {
+        "id": 99014614,
+        "ticker": "INZON",
+        "logoSince": "2026-12-02",
+        "startDate": "2025-12-04T23:13:00Z"
+      },
       {
         "id": 99014640,
         "ticker": "KDR",
@@ -381,6 +417,12 @@
       }
     ],
     "2025-08": [
+      {
+        "id": 99014296,
+        "ticker": "RELY.",
+        "logoSince": "2026-12-02",
+        "startDate": "2025-08-03T10:51:15Z"
+      },
       {
         "id": 99014348,
         "ticker": "K-162",
@@ -581,6 +623,12 @@
       }
     ],
     "2025-04": [
+      {
+        "id": 99014062,
+        "ticker": "-D.D-",
+        "logoSince": "2026-12-02",
+        "startDate": "2025-04-27T20:31:50Z"
+      },
       {
         "id": 99014035,
         "ticker": "FISHY",
@@ -900,6 +948,12 @@
     ],
     "2024-10": [
       {
+        "id": 99013580,
+        "ticker": "HIGH.",
+        "logoSince": "2026-12-02",
+        "startDate": "2024-10-15T00:06:55Z"
+      },
+      {
         "id": 99013564,
         "ticker": "DODIK",
         "logoSince": "2026-10-20",
@@ -1018,6 +1072,12 @@
     ],
     "2024-08": [
       {
+        "id": 99013437,
+        "ticker": "SCA",
+        "logoSince": "2026-12-02",
+        "startDate": "2024-08-10T03:22:44Z"
+      },
+      {
         "id": 99013465,
         "ticker": "W-FOX",
         "logoSince": "2025-09-02",
@@ -1043,6 +1103,12 @@
       }
     ],
     "2024-07": [
+      {
+        "id": 99013400,
+        "ticker": "OA.",
+        "logoSince": "2026-12-02",
+        "startDate": "2024-07-14T12:02:47Z"
+      },
       {
         "id": 99013390,
         "ticker": "-VL-",
@@ -1197,6 +1263,12 @@
       }
     ],
     "2024-05": [
+      {
+        "id": 99013229,
+        "ticker": "LIGMA",
+        "logoSince": "2026-12-02",
+        "startDate": "2024-05-10T21:13:01Z"
+      },
       {
         "id": 99013233,
         "ticker": "OSEC",
