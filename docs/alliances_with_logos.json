@@ -1,98 +1,38 @@
 {
   "newest": [
     {
-      "id": 99013229,
-      "ticker": "LIGMA",
-      "logoSince": "2026-12-02",
-      "startDate": "2024-05-10T21:13:01Z"
+      "id": 99011973,
+      "ticker": "R.P.B",
+      "logoSince": "2026-12-08",
+      "startDate": "2022-12-31T19:27:53Z"
     },
     {
-      "id": 99013400,
-      "ticker": "OA.",
-      "logoSince": "2026-12-02",
-      "startDate": "2024-07-14T12:02:47Z"
+      "id": 99013982,
+      "ticker": "GNOME",
+      "logoSince": "2026-12-08",
+      "startDate": "2025-03-22T22:34:37Z"
     },
     {
-      "id": 99013437,
-      "ticker": "SCA",
-      "logoSince": "2026-12-02",
-      "startDate": "2024-08-10T03:22:44Z"
+      "id": 99014643,
+      "ticker": "GETRL",
+      "logoSince": "2026-12-08",
+      "startDate": "2025-12-17T08:56:01Z"
     },
     {
-      "id": 99013580,
-      "ticker": "HIGH.",
-      "logoSince": "2026-12-02",
-      "startDate": "2024-10-15T00:06:55Z"
-    },
-    {
-      "id": 99014062,
-      "ticker": "-D.D-",
-      "logoSince": "2026-12-02",
-      "startDate": "2025-04-27T20:31:50Z"
-    },
-    {
-      "id": 99014296,
-      "ticker": "RELY.",
-      "logoSince": "2026-12-02",
-      "startDate": "2025-08-03T10:51:15Z"
-    },
-    {
-      "id": 99014614,
-      "ticker": "INZON",
-      "logoSince": "2026-12-02",
-      "startDate": "2025-12-04T23:13:00Z"
-    },
-    {
-      "id": 99014712,
-      "ticker": "CNG",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-01-12T13:07:27Z"
-    },
-    {
-      "id": 99014747,
-      "ticker": "APE-X",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-01-25T12:34:50Z"
-    },
-    {
-      "id": 99014748,
-      "ticker": "SL0NS",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-01-25T21:04:00Z"
-    },
-    {
-      "id": 99014869,
-      "ticker": "PLAGA",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-03-14T19:44:27Z"
-    },
-    {
-      "id": 99014874,
-      "ticker": "TYTC",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-03-18T10:03:26Z"
-    },
-    {
-      "id": 99014933,
-      "ticker": "EXPR",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-04-15T20:11:12Z"
-    },
-    {
-      "id": 99015003,
-      "ticker": "-HXN-",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-05-16T17:56:07Z"
-    },
-    {
-      "id": 99015016,
-      "ticker": "SLIDE",
-      "logoSince": "2026-12-02",
-      "startDate": "2026-05-20T23:17:48Z"
+      "id": 99014995,
+      "ticker": "SFPAS",
+      "logoSince": "2026-12-08",
+      "startDate": "2026-05-14T21:45:43Z"
     }
   ],
   "hasLogos": {
     "2026-05": [
+      {
+        "id": 99014995,
+        "ticker": "SFPAS",
+        "logoSince": "2026-12-08",
+        "startDate": "2026-05-14T21:45:43Z"
+      },
       {
         "id": 99015003,
         "ticker": "-HXN-",
@@ -271,6 +211,12 @@
       }
     ],
     "2025-12": [
+      {
+        "id": 99014643,
+        "ticker": "GETRL",
+        "logoSince": "2026-12-08",
+        "startDate": "2025-12-17T08:56:01Z"
+      },
       {
         "id": 99014614,
         "ticker": "INZON",
@@ -673,6 +619,12 @@
       }
     ],
     "2025-03": [
+      {
+        "id": 99013982,
+        "ticker": "GNOME",
+        "logoSince": "2026-12-08",
+        "startDate": "2025-03-22T22:34:37Z"
+      },
       {
         "id": 99013983,
         "ticker": "ROYAL",
@@ -2491,6 +2443,12 @@
       }
     ],
     "2022-12": [
+      {
+        "id": 99011973,
+        "ticker": "R.P.B",
+        "logoSince": "2026-12-08",
+        "startDate": "2022-12-31T19:27:53Z"
+      },
       {
         "id": 99011952,
         "ticker": "ESSNC",
