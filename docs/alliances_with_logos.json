@@ -1,32 +1,62 @@
 {
   "newest": [
     {
-      "id": 99011973,
-      "ticker": "R.P.B",
-      "logoSince": "2026-12-08",
-      "startDate": "2022-12-31T19:27:53Z"
+      "id": 1644918530,
+      "ticker": "-BCA-",
+      "logoSince": "2026-12-22",
+      "startDate": "2010-03-15T00:22:00Z"
     },
     {
-      "id": 99013982,
-      "ticker": "GNOME",
-      "logoSince": "2026-12-08",
-      "startDate": "2025-03-22T22:34:37Z"
+      "id": 99014568,
+      "ticker": "KING",
+      "logoSince": "2026-12-22",
+      "startDate": "2025-11-24T22:15:25Z"
     },
     {
-      "id": 99014643,
-      "ticker": "GETRL",
-      "logoSince": "2026-12-08",
-      "startDate": "2025-12-17T08:56:01Z"
+      "id": 99014582,
+      "ticker": "GIC",
+      "logoSince": "2026-12-22",
+      "startDate": "2025-11-26T18:56:32Z"
     },
     {
-      "id": 99014995,
-      "ticker": "SFPAS",
-      "logoSince": "2026-12-08",
-      "startDate": "2026-05-14T21:45:43Z"
+      "id": 99014592,
+      "ticker": "TYRN",
+      "logoSince": "2026-12-22",
+      "startDate": "2025-11-28T21:49:39Z"
+    },
+    {
+      "id": 99014691,
+      "ticker": "AYC",
+      "logoSince": "2026-12-22",
+      "startDate": "2026-01-05T01:35:14Z"
+    },
+    {
+      "id": 99014692,
+      "ticker": "AYCEH",
+      "logoSince": "2026-12-22",
+      "startDate": "2026-01-05T01:42:15Z"
+    },
+    {
+      "id": 99014912,
+      "ticker": "SASHA",
+      "logoSince": "2026-12-22",
+      "startDate": "2026-04-04T13:44:11Z"
+    },
+    {
+      "id": 99015037,
+      "ticker": "SOS",
+      "logoSince": "2026-12-22",
+      "startDate": "2026-05-29T20:02:12Z"
     }
   ],
   "hasLogos": {
     "2026-05": [
+      {
+        "id": 99015037,
+        "ticker": "SOS",
+        "logoSince": "2026-12-22",
+        "startDate": "2026-05-29T20:02:12Z"
+      },
       {
         "id": 99014995,
         "ticker": "SFPAS",
@@ -53,6 +83,12 @@
       }
     ],
     "2026-04": [
+      {
+        "id": 99014912,
+        "ticker": "SASHA",
+        "logoSince": "2026-12-22",
+        "startDate": "2026-04-04T13:44:11Z"
+      },
       {
         "id": 99014933,
         "ticker": "EXPR",
@@ -125,6 +161,18 @@
       }
     ],
     "2026-01": [
+      {
+        "id": 99014691,
+        "ticker": "AYC",
+        "logoSince": "2026-12-22",
+        "startDate": "2026-01-05T01:35:14Z"
+      },
+      {
+        "id": 99014692,
+        "ticker": "AYCEH",
+        "logoSince": "2026-12-22",
+        "startDate": "2026-01-05T01:42:15Z"
+      },
       {
         "id": 99014747,
         "ticker": "APE-X",
@@ -261,6 +309,24 @@
       }
     ],
     "2025-11": [
+      {
+        "id": 99014582,
+        "ticker": "GIC",
+        "logoSince": "2026-12-22",
+        "startDate": "2025-11-26T18:56:32Z"
+      },
+      {
+        "id": 99014568,
+        "ticker": "KING",
+        "logoSince": "2026-12-22",
+        "startDate": "2025-11-24T22:15:25Z"
+      },
+      {
+        "id": 99014592,
+        "ticker": "TYRN",
+        "logoSince": "2026-12-22",
+        "startDate": "2025-11-28T21:49:39Z"
+      },
       {
         "id": 99014522,
         "ticker": "FIRE",
@@ -7534,6 +7600,14 @@
         "ticker": "ECHO",
         "logoSince": "2025-05-17",
         "startDate": "2010-04-22T05:22:00Z"
+      }
+    ],
+    "2010-03": [
+      {
+        "id": 1644918530,
+        "ticker": "-BCA-",
+        "logoSince": "2026-12-22",
+        "startDate": "2010-03-15T00:22:00Z"
       }
     ],
     "2010-01": [
